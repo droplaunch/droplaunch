@@ -8,8 +8,7 @@
 <br>
 -Besides this game-development company, as a passionate computer science student in high-school, I had formerly worked on 2 projects. One of them was called <a href="https://freshclass.netlify.app/">Freshclass CSS</a>. The other one was where I was the former Co-President at <a href="https://www.youtube.com/@ComputeXDPSD">ComputeX</a>. I did a lot besides these 2 projects as a high-school student and that gave me an experience of navigating through my surroundings as a future engineer. 
 <br>
--You can check out my previous projects and work over on my: <img height="30" width="30" src="https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/in-logo/fg/brand-inlogo-download-fg-dsk-v01.png/jcr:content/renditions/brand-inlogo-download-fg-dsk-v01-2x.png"></a>
-<br>
+-You can check out my previous projects and work over on my: <a href="https://www.linkedin.com/in/gokul-sanjeev-shenoy"><img height="30" width="30" src="https://content.linkedin.com/content/dam/me/business/en-us/amp/xbu/linkedin-revised-brand-guidelines/in-logo/fg/brand-inlogo-download-fg-dsk-v01.png/jcr:content/renditions/brand-inlogo-download-fg-dsk-v01-2x.png" alt="LinkedIn"></a><br>
 ## &#x270d; Blog & Writing
 
 Apart from coding, I also maintain a blog on <a href="https://dev.to/CoderBroDev"><img height="30" src="https://raw.githubusercontent.com/WaylonWalker/WaylonWalker/main/icon/dev.png"></a> and now on my personal website, <a href="https://thesocialjournal.netlify.app/">The Social Journal</a>.
